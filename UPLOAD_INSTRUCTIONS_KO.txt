@@ -1,0 +1,17 @@
+RESEARCH IDEAS 페이지 추가 · GitHub 업로드
+
+1. 이 폴더에서 HTML 6개만 선택하여 기존 GitHub my-website 저장소 최상위(root)에 업로드합니다. ZIP 자체는 업로드하지 않습니다.
+   - index.html
+   - research-interests.html
+   - publications.html
+   - research-ideas.html (새 탭)
+   - cv.html
+   - beyond-cv.html
+2. Add file > Upload files > Commit changes.
+3. style.css 및 사진, cv.pdf, .github, scripts 는 건드리지 마세요.
+4. 새 URL: https://psydj370.github.io/my-website/research-ideas.html
+5. 슬라이드가 보이지 않으면 원본 Google Slides에서 [공유 > 일반 액세스 > 링크가 있는 모든 사용자 > 뷰어]를 확인하세요.
+6. 공개 연구자료로 완전히 배포하려면 Google Slides의 [파일 > 공유 > 웹에 게시 > 삽입 > 게시]에서 공개할 수도 있습니다. 이 경우 Google이 새 /d/e/.../pubembed 주소를 생성할 수 있으며, 새 주소를 적용하려면 research-ideas.html의 iframe src를 변경해야 합니다.
+7. Google Slides가 수정되면 페이지 새로고침 또는 'Refresh slides' 버튼으로 최신 내용을 확인할 수 있습니다. 이미 열어둔 페이지가 자동으로 즉시 바뀌는 형태는 아닙니다.
+
+주의: Google Slides 연동 계정에서는 해당 ID의 접근 권한 확인이 되지 않았습니다. 파일은 전달받은 링크의 ID를 사용하여 구성했습니다. 공개적으로 보이는지 GitHub 업로드 후 확인이 필요합니다.
